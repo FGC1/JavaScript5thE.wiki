@@ -30,3 +30,11 @@
 * filter
 * forEach
 * map
+# Math对象
+* abs
+* min
+* max
+* ceil
+* floor
+* round
+* 
